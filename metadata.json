@@ -1,0 +1,7 @@
+{
+  "name": "ChefGemini - AI Cooking Assistant",
+  "description": "An intelligent cooking companion that generates recipes from available ingredients, identifies food from images, and provides step-by-step culinary guidance using Google Gemini.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
